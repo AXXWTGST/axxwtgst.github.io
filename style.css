@@ -242,8 +242,40 @@ main,
   text-decoration: none;
 }
 
+.course-links {
+  display: grid;
+  gap: 12px;
+  max-width: 520px;
+}
+
+.course-links a {
+  display: flex;
+  min-height: 56px;
+  align-items: center;
+  border: 1px solid #d3c1a6;
+  background: #ffffff;
+  color: #2b2419;
+  font-weight: 700;
+  padding: 0 18px;
+  text-decoration: none;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.course-links a:hover {
+  background: #e7dac1;
+  border-color: #c9b28c;
+  text-decoration: none;
+}
+
 .home-intro {
   padding-right: 8px;
+}
+
+.course-page h1 {
+  margin: 0 0 18px;
+  font-size: clamp(2rem, 3vw, 3rem);
+  line-height: 1.1;
+  color: #1d1610;
 }
 
 .detail-panel h2 {
